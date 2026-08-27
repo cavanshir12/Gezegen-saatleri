@@ -1,0 +1,6 @@
+{
+  "name": "Havas Saatleri ve Ricalül Gayb Rehberi",
+  "description": "Gezegen saatleri, Ricalül Gayb yönleri, Hicri takvim ve göksel vakitler rehberi.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
